@@ -1,1 +1,1 @@
-# discrete_mathematics
+Homework discrete mathematics
